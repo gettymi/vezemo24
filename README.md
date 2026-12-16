@@ -4,8 +4,8 @@ Website for a cargo-transport company in Kyiv: van deliveries around the
 city and region, intercity runs across Ukraine, and international trips to
 Europe. Commercial work for a client, published with their agreement.
 
-**Status: in progress.** The rebuild lives on the `version2` branch and is
-not deployed yet.
+**Status:** version 1 has been live at [vezemo24.com](https://vezemo24.com)
+since 2025. This repository is its rebuild, which is not deployed yet.
 
 ---
 
